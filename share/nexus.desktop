@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Nexus ASCII
+Name[ru]=Nexus ASCII
+Comment=Codex chat and agent routing
+Comment[ru]=Чат Codex и маршруты агентов
+Exec=nexus
+Icon=nexus
+Terminal=false
+Categories=Development;
+StartupWMClass=nexus

@@ -1,0 +1,11 @@
+/build/
+/.cache/
+/.codex/
+/.env*
+/AGENTS.md
+*.log
+*.user
+*.jsonl
+*.sqlite*
+*.pem
+*.key
